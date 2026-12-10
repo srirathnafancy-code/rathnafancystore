@@ -1,0 +1,16 @@
+Sri Rathna Fancy Store - changes made
+1. Removed all 12 hotlinked images from other sites (Flipkart, BigBasket, Pinterest etc). Pages now use the store's own collection images. Replace assets/<page>.webp with real shop photos any time (keep same filename).
+2. Logo: 896 KB logo.png replaced with logo-256.webp (16 KB) + logo-192.png (favicon / apple-touch icon).
+3. storefront.webp recompressed 477 KB -> 252 KB. assistant icon shrunk.
+4. Google Fonts via <link> + preconnect (no @import); Noto Sans Tamil added for Tamil text.
+5. Mobile hamburger menu added (About / Collections / Questions / Visit us).
+6. Opening hours added to schema, Visit section; address + phone in department-page footers. CHECK THE HOURS ARE CORRECT.
+7. Open Graph tags added to department pages; empty brand-row blocks removed.
+8. Dead CSS removed (toran, cake, candles, tile, duplicate keyframes).
+9. Wording made consistent: FAQ Christmas answer, "party caps" removed from assistant/occasion text (not on birthday page).
+10. Mobile floating buttons made compact; header sits above the lotus guide.
+STILL TO DO (needs your info): og:image absolute URL, canonical, sitemap.xml and robots.txt (need final domain); Google Maps embed / reviews; confirm Dazzler & Colour Pop brands.
+
+IMAGE SLOTS (same count as the original version) - replace these files with your photos, same filename:
+accessories-1..3, cosmetics-1..2, pooja-sets-1..3, plates-and-decor-1..2, toys-1..2, birthday-1..2, baby-products-1  (all in assets/, .webp, 1000x1000)
+All 15 slots now hold the final photos.

@@ -1,0 +1,17 @@
+{
+ "name": "Sri Rathna Fancy Store",
+ "short_name": "Sri Rathna",
+ "description": "Fancy store on Big Bazaar Street, Mayiladuthurai since 2000",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#F8F3E4",
+ "theme_color": "#476B33",
+ "lang": "en-IN",
+ "icons": [
+  {
+   "src": "assets/logo-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  }
+ ]
+}
